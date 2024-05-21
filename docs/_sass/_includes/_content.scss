@@ -86,6 +86,12 @@
 		padding: 0;
 	}
 
+	p > img {
+		margin-left: 0;
+		margin-right: 0;
+		max-width: 100%;
+	}
+
 	p a {
 		font-weight: $bold-weight;
 		border-bottom: 2px solid transparent;
@@ -195,7 +201,7 @@
 				padding: 20px;
 			}
 		}
-		
+
 		tr {
 
 			&:nth-child(2n) {
@@ -259,7 +265,7 @@
 					text-align: center;
 					color: $text-light-color;
 				}
-				
+
 				p {
 					display: inline;
 					max-width: 100%;
