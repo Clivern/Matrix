@@ -1,12 +1,12 @@
 ---
 title: Understanding Embeddings
 date: 2025-09-10 00:00:00
-featured_image: https://images.unsplash.com/photo-1556189250-72ba954cfc2b?q=90&fm=jpg&w=1000&fit=max
+featured_image: https://images.unsplash.com/photo-1557089482-bba61ed82e8d?q=90&fm=jpg&w=1000&fit=max
 excerpt: An embedding is just a way to turn text into a list of numbers. Same idea as coordinates on a map. sentences that mean similar things end up close together, even when they use different words.
 keywords: embeddings, sentence-transformers, bge-m3, vector-search, chromadb
 ---
 
-![](https://images.unsplash.com/photo-1556189250-72ba954cfc2b?q=90&fm=jpg&w=1000&fit=max)
+![](https://images.unsplash.com/photo-1557089482-bba61ed82e8d?q=90&fm=jpg&w=1000&fit=max)
 
 An embedding is just a way to turn text into a list of numbers. Same idea as coordinates on a map. sentences that mean similar things end up close together, even when they use different words.
 
