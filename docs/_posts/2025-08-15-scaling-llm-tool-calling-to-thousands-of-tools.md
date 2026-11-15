@@ -1,6 +1,6 @@
 ---
 title: Scaling LLM Tool Calling to Thousands of Tools
-date: 2026-08-24 00:00:00
+date: 2025-08-15 00:00:00
 featured_image: https://images.unsplash.com/photo-1508528000085-57406ae6b7bd?q=90&fm=jpg&w=1000&fit=max
 excerpt: Sending every tool definition with each prompt works for a handful of tools but fails at a thousand. Here's how to load only the tools the model needs by searching a tool catalog with embeddings.
 keywords: llm, tool-use, function-calling, embeddings, rag, langchain, langgraph, chroma, python, agents
