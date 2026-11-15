@@ -1,12 +1,12 @@
 ---
 title: Scaling LLM Tool Calling to Thousands of Tools
 date: 2026-08-24 00:00:00
-featured_image: https://images.unsplash.com/photo-1560410168-c68aed318d67?q=90&fm=jpg&w=1000&fit=max
+featured_image: https://images.unsplash.com/photo-1508528000085-57406ae6b7bd?q=90&fm=jpg&w=1000&fit=max
 excerpt: Sending every tool definition with each prompt works for a handful of tools but fails at a thousand. Here's how to load only the tools the model needs by searching a tool catalog with embeddings.
 keywords: llm, tool-use, function-calling, embeddings, rag, langchain, langgraph, chroma, python, agents
 ---
 
-![](https://images.unsplash.com/photo-1560410168-c68aed318d67?q=90&fm=jpg&w=1000&fit=max)
+![](https://images.unsplash.com/photo-1508528000085-57406ae6b7bd?q=90&fm=jpg&w=1000&fit=max)
 
 A model can only call tools it knows about. The simplest approach is to send every tool definition with every request. That works for a few tools. At a few hundred, it becomes slow and expensive. At a few thousand, the model starts choosing the wrong tool, or the prompt stops fitting in the context window.
 
