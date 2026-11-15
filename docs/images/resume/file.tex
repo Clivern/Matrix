@@ -9,6 +9,10 @@
 
 \usepackage[english]{babel}
 \usepackage[utf8x]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[default]{sourcesanspro}      % Source Sans Pro as the document font
+\usepackage{needspace}                   % Keep headings and entries from splitting across pages
+\usepackage{multicol}                    % Two-column lists
 \usepackage[protrusion=true,expansion=true]{microtype}
 \usepackage{amsmath,amsfonts,amsthm}     % Math packages
 \usepackage{graphicx}                    % Enable pdflatex
@@ -32,7 +36,7 @@
 \usepackage{sectsty}
 
 \sectionfont{%			            % Change font of \section command
-	\usefont{OT1}{phv}{b}{n}%		% bch-b-n: CharterBT-Bold font
+	\bfseries%						% Bold Source Sans Pro
 	\sectionrule{0pt}{0pt}{-5pt}{3pt}}
 
 %%% Macros
@@ -42,14 +46,14 @@
 \newcommand{\sepspace}{\vspace*{1em}}		% Vertical space macro
 
 \newcommand{\MyName}[1]{ % Name
-		\Huge \usefont{OT1}{phv}{b}{n} \hfill #1
+		\Huge \bfseries \hfill #1
 		\par \normalsize \normalfont}
 
 \newcommand{\MySlogan}[1]{ % Slogan (optional)
-		\large \usefont{OT1}{phv}{m}{n}\hfill \textit{#1}
+		\large \hfill \textit{#1}
 		\par \normalsize \normalfont}
 
-\newcommand{\NewPart}[1]{\section*{\uppercase{#1}}}
+\newcommand{\NewPart}[1]{\needspace{14\baselineskip}\section*{\uppercase{#1}}}
 
 \newcommand{\PersonalEntry}[2]{
 		\noindent\hangindent=2em\hangafter=0 % Indentation
@@ -73,6 +77,7 @@
 		\normalsize \par}
 
 \newcommand{\WorkEntry}[4]{				  % Same as \EducationEntry
+		\needspace{10\baselineskip}       % Start the entry on a new page rather than split it
 		\noindent \textbf{#1} \hfill      % Jobname
 		\colorbox{Black}{\color{White}#2} \par  % Duration
 		\noindent \textit{#3} \par              % Company
@@ -138,7 +143,16 @@ In 2012, I created clivern.com to share my projects and tutorials about web deve
 %%% ------------------------------------------------------------
 \NewPart{Experience}{}
 
-\WorkEntry{Software Engineer}{Jan 2026 - Present}{HousingAnywhere, Rotterdam, Netherlands}{\begin{itemize}
+\WorkEntry{Software Engineer}{Jan 2027 - Present}{Rabobank (via Experis), Netherlands}{\begin{itemize}
+\item Joining the Agentic AI Centre of Excellence, defining how AI agents are safely and effectively deployed at scale within a regulated financial institution.
+\item Building and operating production agentic AI systems and AI-powered applications, with containerised Python microservices, infrastructure as code and cloud-agnostic abstractions.
+\item Orchestrating long-running agentic workflows with durable workflow engines and agent frameworks such as LangGraph, PydanticAI and Semantic Kernel.
+\item Evaluating agent performance with DeepEval, Ragas and MLflow, including statistical significance testing of improvements.
+\item CI/CD and infrastructure automation with GitHub, Azure DevOps, Terraform, Bicep and Kong.
+\end{itemize}}
+\sepspace
+
+\WorkEntry{Software Engineer}{Jan 2026 - Jan 2027}{HousingAnywhere, Rotterdam, Netherlands}{\begin{itemize}
 \item Joined the Booking Experience team, Working on the Booking Platform.
 \item Built and deployed Agentic AI systems in production to enhance the booking experience, drive more bookings and streamline the process, using LangGraph, LangChain, FastAPI and OpenRouter for LLM routing.
 \item Implemented end-to-end tracing, observability and evals for AI agents with Langfuse, including LLM-as-a-judge scoring.
@@ -227,6 +241,7 @@ In 2012, I created clivern.com to share my projects and tutorials about web deve
 
 These are some of my open source projects. The open source projects change frequently, so please check the full list on GitHub.
 
+\begin{multicols}{2}
 \begin{itemize}
 \item \textbf{\href{https://github.com/Clivern/Cattle}{Cattle}} - Platform to Run and Share Code. It Supports PHP, Python, Ruby, Java, Go, Rust, C and C++.
 \item \textbf{\href{https://github.com/Clivern/Beetle}{Beetle}} - Kubernetes multi-cluster deployment automation service.
@@ -285,6 +300,7 @@ These are some of my open source projects. The open source projects change frequ
 \item \textbf{\href{https://github.com/Clivern/Diffsay}{Diffsay}} - Generate a Conventional Commit Message Locally With MLX.
 \item \textbf{\href{https://github.com/Clivern/Leif}{Leif}} - Stdio MCP Server for a Local PostgreSQL Database.
 \end{itemize}
+\end{multicols}
 
 
 %%% Education

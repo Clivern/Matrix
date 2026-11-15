@@ -22,8 +22,17 @@ In 2012, created clivern.com to share projects and tutorials about web developme
 
 ## Experience
 
+### Software Engineer — Rabobank (via Experis), Netherlands
+Jan 2027 – Present
+
+- Joining the Agentic AI Centre of Excellence, defining how AI agents are safely and effectively deployed at scale within a regulated financial institution.
+- Building and operating production agentic AI systems and AI-powered applications, with containerised Python microservices, infrastructure as code and cloud-agnostic abstractions.
+- Orchestrating long-running agentic workflows with durable workflow engines and agent frameworks such as LangGraph, PydanticAI and Semantic Kernel.
+- Evaluating agent performance with DeepEval, Ragas and MLflow, including statistical significance testing of improvements.
+- CI/CD and infrastructure automation with GitHub, Azure DevOps, Terraform, Bicep and Kong.
+
 ### Software Engineer — HousingAnywhere, Rotterdam, Netherlands
-Jan 2026 – Present
+Jan 2026 – Jan 2027
 
 - Booking Experience team, working on the booking platform.
 - Built and deployed production agentic AI systems to improve booking and drive more bookings, using LangGraph, LangChain, FastAPI and OpenRouter for LLM routing.
