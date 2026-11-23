@@ -1,12 +1,12 @@
 ---
 title: Understanding Elixir Supervisor
 date: 2025-08-17 00:00:00
-featured_image: https://images.unsplash.com/photo-1550437588-6fce3339d1f5?q=90&fm=jpg&w=1000&fit=max
+featured_image: https://images.unsplash.com/photo-1576557522628-43d19f9d9896?q=90&fm=jpg&w=1000&fit=max
 excerpt: A Supervisor is a process that supervises other processes (child processes). Supervisors are used to build a hierarchical process structure called a supervision tree.
 keywords: elixir, supervisor, phoenix
 ---
 
-![](https://images.unsplash.com/photo-1550437588-6fce3339d1f5?q=90&fm=jpg&w=1000&fit=max)
+![](https://images.unsplash.com/photo-1576557522628-43d19f9d9896?q=90&fm=jpg&w=1000&fit=max)
 
 A Supervisor is a process that supervises other processes (child processes). Supervisors are used to build a hierarchical process structure called a supervision tree.
 
