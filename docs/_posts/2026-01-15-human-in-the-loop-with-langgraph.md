@@ -1,12 +1,12 @@
 ---
 title: Human in the Loop with LangGraph
 date: 2026-01-15 00:00:00
-featured_image: https://images.unsplash.com/photo-1601950135061-76231010f960?q=90&fm=jpg&w=1000&fit=max
+featured_image: https://images.unsplash.com/photo-1785019000785-8c3c72977cf1?q=90&fm=jpg&w=1000&fit=max
 excerpt: An agent should not send an email or delete a record just because the model said so. LangGraph can pause a run, wait for a person, and continue from the same state.
 keywords: langgraph, human-in-the-loop, agents, interrupt, langchain
 ---
 
-![](https://images.unsplash.com/photo-1601950135061-76231010f960?q=90&fm=jpg&w=1000&fit=max)
+![](https://images.unsplash.com/photo-1785019000785-8c3c72977cf1?q=90&fm=jpg&w=1000&fit=max)
 
 An agent that acts on its own is useful until it sends the wrong email to a customer. Some steps need a person to say yes first. Sending a support reply, issuing a refund, or deleting a record are some examples. The agent does the work up to that step, then stops and waits.
 
