@@ -1,5 +1,5 @@
 ansible==13.6.0
-ansible-core==2.20.12
+ansible-core==2.22.1
 ansible-runner==2.4.2
 certifi==2026.11.20
 cffi==2.1.1
