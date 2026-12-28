@@ -12,7 +12,7 @@ greenlet==3.5.6
 idna==3.22
 Jinja2==3.1.6
 lockfile==0.12.2
-markdown-it-py==4.3.0
+markdown-it-py==4.4.0
 MarkupSafe==3.0.4
 mdurl==0.1.2
 msgpack==1.2.4
@@ -23,7 +23,7 @@ pexy==0.9.6
 prettytable==3.17.0
 ptyprocess==0.7.0
 pycparser==3.12
-Pygments==2.21.0
+Pygments==2.21.1
 pynvim==0.5.2
 python-daemon==3.1.2
 PyYAML==6.0.3
